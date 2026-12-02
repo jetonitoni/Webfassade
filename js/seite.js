@@ -61,6 +61,7 @@
     $('#a-vorschau').textContent = text;
     $('[data-weg="mail"]').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Entwurf für ' + (b || 'meine Website')) + '&body=' + encodeURIComponent(text);
     $('[data-weg="sms"]').href = 'sms:' + TEL + '?&body=' + encodeURIComponent(text);
+    $('[data-weg="wa"]').href = 'https://wa.me/' + TEL.replace('+', '') + '?text=' + encodeURIComponent(text);
   }
   betrieb.addEventListener('input', aktualisiere);
   ort.addEventListener('input', aktualisiere);
