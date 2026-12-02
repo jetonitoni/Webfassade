@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /entwurf/
+Allow: /
 
 Sitemap: https://webfassade.ch/sitemap.xml
